@@ -1,0 +1,8 @@
+{
+  "name": "JXMD Encryption",
+  "description": "Enterprise JS & HTML Obfuscator by Joel James Technology with batch ZIP download, custom prefix/suffix, and user accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
